@@ -25,3 +25,6 @@ The trend is measured over about one minute, and fading makes it add roughly 32 
 
 ## Owner
 Member 3 - Brain
+
+## Development
+Working on the Bash implementation in brain-bash branch.
