@@ -133,6 +133,10 @@ Command (started 08:25:51):
 First attempt (08:17:31): `(head -c 2750M /dev/zero; sleep 90) | tail > /dev/null`.
 The guard dog flagged `tail` as an unknown high-CPU process, so Mazbot showed Scared instead.
 
+![Mazbot Scared during the first attempt](images/omar-memory-scared.png)
+
+*Scared at 08:17: the guard dog reported `tail` (PID 22029) using over 75% CPU. Memory was still rising (68.6%).*
+
 ![Mazbot Worried](images/omar-memory.png)
 
 History lines from logs/metrics.csv:
@@ -185,4 +189,3 @@ timestamp,load_1min,load_5min,load_15min,cpu_usage_percent,memory_used_mb,memory
 2026-12-23T08:27:59,0.10,0.17,0.61,0.12,606.40,16.74,1.80,0.18,8233689407,7379366033,,0
 ```
 
-![Mazbot Scared during the first attempt](images/omar-memory-scared.png)
