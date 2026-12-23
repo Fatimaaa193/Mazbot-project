@@ -11,10 +11,10 @@ SysPet is an Operating Systems monitoring project that turns live Linux system m
 | **Guard Dog** (Protect) | `guard-dog` | Abdelrahman ([@Momen175](https://github.com/Momen175)) | `guard/guard_dog.sh`, `sha256sum` integrity, listening ports, failed logins, unknown high-CPU checks |
 
 ### Mood Faces Ownership
-- **Happy, Tired**: `[Fill Name]`
-- **Hungry, Feverish**: `[Fill Name]`
-- **Scared, Worried**: `[Fill Name]`
-- **Sleeping + Animated SVG (`pet/`)**: `[Fill Name]`
+- **Happy, Tired**: Omar, Hamdy, Fatima and Abdelrahman (drawn together)
+- **Hungry, Feverish**: Omar, Hamdy, Fatima and Abdelrahman (drawn together)
+- **Scared, Worried**: Omar, Hamdy, Fatima and Abdelrahman (drawn together)
+- **Sleeping + Animated SVG (`pet/`)**: Omar, Hamdy, Fatima and Abdelrahman (drawn together)
 
 ## Quick Start
 You need Linux or WSL. The project is written in Bash and awk; the only other tool is the web server that comes with Python 3 (`python3 -m http.server`).
