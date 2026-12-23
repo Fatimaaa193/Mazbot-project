@@ -53,7 +53,7 @@ kind == "mood" && /^\{/ {
     mood_line[++changes] = $0; m = field($0, "mood"); t = seconds(field($0, "timestamp"))
     if (changes > 1 && t > last_time) spent[last_mood] += t - last_time
     if (!(m in spent)) spent[m] = 0
-    if (m ~ /tired|hungry|feverish|worried|scared/) had_problem = 1
+    if (m ~ /tired|hungry|feverish|volcano|worried|scared/) had_problem = 1
     if (m == "happy" && had_problem) recovered = 1
     last_mood = m; last_time = t
 }
