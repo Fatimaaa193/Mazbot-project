@@ -34,7 +34,7 @@ rm ~/big.tmp
 - Time: 07:34:30 to 07:35:03
 - Disk used before / during / after: 1.29 GB / 2.29 GB / 1.29 GB (0.13% / 0.23% / 0.13%)
 - Mood: Happy, then **Hungry** at 07:34:35
-- **The limit was lowered for this test.** The disk is 1007 GB, so filling 90% of it was not safe. `disk_hungry_enter` in `config.json` was 0.2 during the test and went back to 90 after it. With the normal limit, an extra 1 GB (tested at 07:18:56) did not change the mood.
+- **The limit was lowered for this test.** The disk is 1007 GB, so I used a small 1 GB file and a lower limit. `disk_hungry_enter` in `config.json` was 0.2 during the test and went back to 90 after it. With the normal limit, an extra 1 GB (tested at 07:18:56) did not change the mood.
 
 | timestamp | disk_used_gb | disk_usage_percent |
 |---|---|---|
