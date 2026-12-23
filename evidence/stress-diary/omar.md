@@ -9,7 +9,7 @@ Command (started 07:57:40):
 - During: CPU reached 99.94%, load rose to 14.55, Mazbot showed Tired (threshold 80%)
 - After (07:59:42): CPU back to 0.12%, while load dropped more slowly
 
-![Mazbot Tired](cpu-test.png)
+![Mazbot Tired](images/omar-cpu.png)
 
 History lines from logs/metrics.csv:
 
@@ -55,7 +55,7 @@ Commands:
 - 906 GB file: 908G used (Mazbot 90.2%, df shows 95%), mood changed to Hungry
 - After: both files deleted
 
-![Mazbot Hungry](disk-test.png)
+![Mazbot Hungry](images/omar-disk.png)
 
 History lines from logs/metrics.csv:
 
@@ -133,7 +133,7 @@ Command (started 08:25:51):
 First attempt (08:17:31): `(head -c 2750M /dev/zero; sleep 90) | tail > /dev/null`.
 The guard dog flagged `tail` as an unknown high-CPU process, so Mazbot showed Scared instead.
 
-![Mazbot Worried](memory-test.png)
+![Mazbot Worried](images/omar-memory.png)
 
 History lines from logs/metrics.csv:
 
@@ -184,3 +184,5 @@ timestamp,load_1min,load_5min,load_15min,cpu_usage_percent,memory_used_mb,memory
 2026-12-23T08:27:53,0.12,0.17,0.62,0.37,612.23,16.90,1.80,0.18,8233669285,7379345911,,0
 2026-12-23T08:27:59,0.10,0.17,0.61,0.12,606.40,16.74,1.80,0.18,8233689407,7379366033,,0
 ```
+
+![Mazbot Scared during the first attempt](images/omar-memory-scared.png)
